@@ -166,37 +166,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://soravin-studio.vercel.app/news/دردسر-هوش-مصنوعی-برای-بازیهای-ویدیویی-ساخت-مادهای-مخرب.html</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://soravin-studio.vercel.app/news/ریا-سیهورن-اطلاعات-تازهای-از-فصل-دوم-pluribus-فاش-کرد؛-۱۰-قس.html</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://soravin-studio.vercel.app/news/از-قوانین-ساختگی-تا-شکایتهای-طولانی؛-توصیههای-یک-قاضی-برای-ا.html</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://soravin-studio.vercel.app/news/نیسان-از-ساخت-خودروهای-اسپرت-بیشتر-منصرف-نشده-است.html</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://soravin-studio.vercel.app/news/قدرتمندترین-ساندبار-سامسونگ-معرفی-شد؛-صدا-از-بالا-و-پایین-شم.html</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://soravin-studio.vercel.app/news/اپل-بیسروصدا-۸-سریال-ازجمله-sugar-و-dark-matter-را-لغو-کرد.html</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://soravin-studio.vercel.app/news/قیمت-گوشی-امروز-۱-دی؛-افت-غیرمنتظره-گلکسی-a26-سامسونگ.html</loc>
+    <loc>https://soravin-studio.vercel.app/news/شاسیبلند-قدرتمند-چری-و-جگوار-لندرور-راهی-خاورمیانه-شد.html</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -206,12 +176,42 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://soravin-studio.vercel.app/news/تارا-فیس-لیفت-با-تغییرات-اساسی-وارد-بازار-میشود.html</loc>
+    <loc>https://soravin-studio.vercel.app/news/چرا-هوای-شهرها-در-زمستان-بیشتر-آلوده-میشود؟.html</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://soravin-studio.vercel.app/news/اولین-خودرو-بدون-فرمان-و-بدون-راننده-تسلا،-خودش-به-خانه-اولی.html</loc>
+    <loc>https://soravin-studio.vercel.app/news/درگذشت-میخائیل-کلاشنیکف؛-۲-دی.html</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soravin-studio.vercel.app/news/لینوکس-گامی-دیگر-برای-تبدیلشدن-به-جایگزین-ویندوز-در-دنیای-گی.html</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soravin-studio.vercel.app/news/زوجی-خانه-رؤیایی-خود-را-در-زمین-همسایه-ساختند-و-مجبور-شدند-ک.html</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soravin-studio.vercel.app/news/خودرویی-که-سارقش-را-دستگیر-میکند-و-به-پاسگاه-پلیس-میبرد؛-اید.html</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soravin-studio.vercel.app/news/زنگ-خطر-شیوع-مرس-در-چین؛-هیچکس-نمیداند-ویروس-از-کجا-آمده-است.html</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soravin-studio.vercel.app/news/ایران-در-سازمان-جهانی-هوش-مصنوعی-با-چین-و-روسیه-همکاری-میکند.html</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://soravin-studio.vercel.app/news/معماران-در-بلژیک-ساختمان-اداری-فرسوده-را-به-جنگل-مسکونی-تبدی.html</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
